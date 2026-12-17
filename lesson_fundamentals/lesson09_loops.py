@@ -67,6 +67,9 @@ for i in range(1,11):
 
 # challenge 2: guess till correct
 # correct = 7
-userinput =""
-while userinput != 7:
-    userinput = int(input("type number"))
+# userinput =""
+# while userinput != 7:
+#     userinput = int(input("type number"))
+
+
+
